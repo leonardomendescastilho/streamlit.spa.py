@@ -1,0 +1,16 @@
+# Arquivos gerados pelo PyCharm
+*.iml
+*.pyc
+__pycache__/
+
+# Ambiente virtual do Python
+venv/
+
+# Arquivos gerados pelo Streamlit
+.streamlit/
+
+# Arquivos gerados pelo VSCode
+.vscode/
+
+# Arquivos gerados pelo Git
+.git/
